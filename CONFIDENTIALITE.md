@@ -20,16 +20,20 @@ Tes codes Xtream, liens M3U, favoris, reprises et réglages sont chiffrés sur t
 
 ## 4. Ton téléphone : rien ne sort
 
-Le lecteur de musique et le lecteur de vidéo lisent tes fichiers directement sur ton téléphone. Rien n'est envoyé sur Internet, rien n'est copié, rien n'est visible par Naïolle ou ses administrateurs. Naïolle n'a accès qu'à ce que tu choisis d'ouvrir (ta musique, une vidéo que tu sélectionnes). Les enregistrements sont rangés uniquement sur ton téléphone. Ton historique, tes statistiques et ton bilan de l'année restent sur ton appareil.
+Le lecteur de musique et le lecteur de vidéo lisent tes fichiers directement sur ton téléphone. Tes fichiers ne sont jamais envoyés sur Internet, jamais copiés, jamais visibles par Naïolle ou ses administrateurs. Seule exception : pour un album sans pochette, Naïolle envoie le nom de l'album et celui de l'artiste au serveur Naïolle, qui cherche une image (Deezer, MusicBrainz) et te la renvoie. Ces services ne voient jamais ton appareil, et rien n'est gardé. Naïolle n'a accès qu'à ce que tu choisis d'ouvrir (ta musique, une vidéo que tu sélectionnes). Les enregistrements sont rangés uniquement sur ton téléphone. Ton historique, tes statistiques et ton bilan de l'année restent sur ton appareil.
 
 ## 5. Ce qui est gardé sur le serveur
 
-Uniquement : ton adresse e-mail, tes données chiffrées (voir 3), la liste de tes appareils connectés (nom du modèle et dernière connexion, pour la limite d'appareils), ton statut Premium (essai, payé, offert, date de fin), et tes codes amis ou Premium. Rien d'autre.
+Uniquement : ton adresse e-mail, tes données chiffrées (voir 3), la liste de tes appareils connectés (nom du modèle et dernière connexion, pour la limite d'appareils), ton statut Premium (essai, payé, offert, date de fin), tes codes amis ou Premium, et des statistiques d'utilisation (voir 5 bis). Rien d'autre.
+
+## 5 bis. Statistiques d'utilisation
+
+Pour améliorer l'appli et t'aider en cas de problème, Naïolle garde : le temps passé dans l'appli chaque jour, le nombre d'ouvertures, le type d'appareil (téléphone, tablette, TV ou PC) et les heures de connexion. Jamais ce que tu regardes ou écoutes, jamais tes playlists. Seul l'administrateur de Naïolle les voit. Elles sont effacées au bout de 13 mois, ou tout de suite si tu supprimes ton compte.
 
 ## 6. Services extérieurs
 
-Hébergement du compte : Supabase. Paiement du Premium : prestataire de paiement sécurisé (Naïolle ne voit jamais ta carte bancaire). Selon les fonctions que tu utilises : la recherche vocale et le scanner de QR code d'Android (Google), le Cast vers la TV (Google Cast), le DNS que tu choisis (Cloudflare, Google, Quad9), et les sites que tu ouvres dans le Navigateur Naïolle. Ils ne reçoivent de Naïolle que ce qui est nécessaire à la fonction utilisée.
+Hébergement du compte : Supabase. Paiement du Premium : prestataire de paiement sécurisé (Naïolle ne voit jamais ta carte bancaire). Selon les fonctions que tu utilises : la recherche vocale et le scanner de QR code d'Android (Google), le Cast vers la TV (Google Cast), le DNS que tu choisis (Cloudflare, Google, Quad9), les pochettes d'albums (Deezer, MusicBrainz, via le relais de Naïolle), et les sites que tu ouvres dans le Navigateur Naïolle. Ils ne reçoivent de Naïolle que ce qui est nécessaire à la fonction utilisée.
 
 ## 7. Tes droits
 
-Tu peux supprimer ton compte à tout moment : Compte Naïolle › « Supprimer mon compte ». Tes données synchronisées (playlists, réglages) et la liste de tes appareils sont effacées définitivement. Seul ton statut Premium (payé ou offert) reste attaché à ton adresse e-mail, pour que tu ne le perdes pas si tu recrées un compte. Tu peux aussi te déconnecter ou retirer un appareil quand tu veux.
+Tu peux supprimer ton compte à tout moment : Compte Naïolle › « Supprimer mon compte ». Tes données synchronisées (playlists, réglages), la liste de tes appareils et tes statistiques d'utilisation sont effacées définitivement. Seul ton statut Premium (payé ou offert) reste attaché à ton adresse e-mail, pour que tu ne le perdes pas si tu recrées un compte. Tu peux aussi te déconnecter ou retirer un appareil quand tu veux.
