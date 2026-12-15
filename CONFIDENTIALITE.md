@@ -28,7 +28,7 @@ Uniquement : ton adresse e-mail, tes données chiffrées (voir 3), la liste de t
 
 ## 5 bis. Statistiques d'utilisation
 
-Pour améliorer l'appli et t'aider en cas de problème, Naïolle garde : le temps passé dans l'appli chaque jour, le nombre d'ouvertures, le type d'appareil (téléphone, tablette, TV ou PC) et les heures de connexion. Jamais ce que tu regardes ou écoutes, jamais tes playlists. Seul l'administrateur de Naïolle les voit. Elles sont effacées au bout de 13 mois, ou tout de suite si tu supprimes ton compte.
+Pour améliorer l'appli et t'aider en cas de problème, Naïolle garde : le temps passé dans l'appli chaque jour, le nombre d'ouvertures, le type d'appareil (téléphone, tablette, TV ou PC), les heures de connexion, et le nombre de profils (dont profils enfants) avec le temps passé en mode enfant, sans aucun prénom ni âge. Jamais ce que tu regardes ou écoutes, jamais tes playlists. Seul l'administrateur de Naïolle les voit. Elles sont effacées au bout de 13 mois, ou tout de suite si tu supprimes ton compte.
 
 ## 6. Services extérieurs
 
