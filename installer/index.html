@@ -75,7 +75,7 @@
 
   /* Les trois choix en haut : téléphone, TV, PC */
   .choices { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:0 0 20px; }
-  .choice { display:flex; flex-direction:column; align-items:center; gap:8px; padding:14px 6px; border-radius:20px; text-decoration:none; color:var(--text);
+  .choice { display:flex; flex-direction:column; align-items:center; text-align:center; line-height:1.2; gap:8px; padding:14px 6px; border-radius:20px; text-decoration:none; color:var(--text);
             font-weight:bold; font-size:15px; line-height:1.2;
             background:linear-gradient(160deg, var(--glass2), var(--glass)); border:1px solid var(--edge); }
 
@@ -135,7 +135,7 @@
   <p class="lead">Tes chaînes, films et séries avec ton abonnement IPTV, dans une appli joyeuse et simple.<br>Téléphone, tablette, TV Android et PC Windows.</p>
 
   <nav class="choices">
-    <a class="choice" href="#telephone"><span class="orb o-violet">📱</span>Téléphone</a>
+    <a class="choice" href="#telephone"><span class="orb o-violet">📱</span>Téléphone et tablette</a>
     <a class="choice" href="#tv"><span class="orb o-teal">📺</span>TV</a>
     <a class="choice" href="#pc"><span class="orb o-rose">💻</span>PC</a>
   </nav>
@@ -187,7 +187,7 @@
     <div style="text-align:center;margin-top:14px"><span class="tag" id="ver">Dernière version</span></div>
     <a class="btn" id="dl" href="https://github.com/naiolle-player/naiolle-player.github.io/releases/latest/download/Naiolle-Player-arm64-v8a.apk">📲 Télécharger Naïolle</a>
     <span class="small">Fichier d'environ 30 Mo. Ça ne s'installe pas ?
-      <a href="https://github.com/naiolle-player/naiolle-player.github.io/releases/latest/download/Naiolle-Player-universal.apk">Version pour tous les téléphones</a> (plus lourde).</span>
+      <a href="https://github.com/naiolle-player/naiolle-player.github.io/releases/latest/download/Naiolle-Player-universal.apk">Version pour tous les téléphones et tablettes</a> (plus lourde).</span>
   </section>
 
   <section class="card" id="tv">
