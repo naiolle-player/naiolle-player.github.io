@@ -37,3 +37,5 @@ Hébergement du compte : Supabase. Paiement du Premium : prestataire de paiement
 ## 7. Tes droits
 
 Tu peux supprimer ton compte à tout moment : Compte Naïolle › « Supprimer mon compte ». Tes données synchronisées (playlists, réglages), la liste de tes appareils et tes statistiques d'utilisation sont effacées définitivement. Seul ton statut Premium (payé ou offert) reste attaché à ton adresse e-mail, pour que tu ne le perdes pas si tu recrées un compte. Tu peux aussi te déconnecter ou retirer un appareil quand tu veux.
+
+Quand tu supprimes ton compte, tu peux, si tu le souhaites, cocher la raison de ton départ : elle sert seulement à améliorer l'appli. L'administrateur de Naïolle voit encore, dans son journal technique, que ton compte a été supprimé (avec ton adresse e-mail, la date, tes appareils et la raison cochée). Rien d'autre n'est gardé.
