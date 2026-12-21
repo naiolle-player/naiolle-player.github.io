@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Installer Naïolle Player</title>
-<meta name="description" content="Installer Naïolle Player sur ton téléphone, ta TV Android ou ton PC Windows : chaînes, films et séries avec ton abonnement IPTV.">
+<meta name="description" content="Installer Naïolle Player sur ton téléphone, ta TV Android, ton PC Windows ou ton Mac : chaînes, films et séries avec ton abonnement IPTV.">
 <meta name="theme-color" content="#1a0b26">
 <style>
   :root {
@@ -73,8 +73,8 @@
   .o-violet { --c1:#8D5CF6; --c2:#F04BB4; --c3:#3b1f86; --glow:rgba(141,92,246,.4); }
   .o-rose { --c1:#FF7BB8; --c2:#2FD8C4; --c3:#a3246d; --glow:rgba(255,123,184,.4); }
 
-  /* Les trois choix en haut : téléphone, TV, PC */
-  .choices { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:0 0 20px; }
+  /* Les quatre choix en haut : téléphone, TV, PC, Mac */
+  .choices { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:0 0 20px; }
   .choice { display:flex; flex-direction:column; align-items:center; text-align:center; line-height:1.2; gap:8px; padding:14px 6px; border-radius:20px; text-decoration:none; color:var(--text);
             font-weight:bold; font-size:15px; line-height:1.2;
             background:linear-gradient(160deg, var(--glass2), var(--glass)); border:1px solid var(--edge); }
@@ -117,6 +117,7 @@
   .price .orb { width:38px; height:38px; font-size:18px; }
   footer { color:var(--dim); font-size:13px; margin-top:10px; line-height:1.6; }
   section { scroll-margin-top:14px; }
+  @media (max-width:440px) { .choices { grid-template-columns:repeat(2,1fr); } }
 </style>
 </head>
 <body>
@@ -132,12 +133,13 @@
 <main>
   <div class="head"><img src="zygo_head.png" alt="Naïolle"></div>
   <h1>Naïolle Player</h1>
-  <p class="lead">Tes chaînes, films et séries avec ton abonnement IPTV, dans une appli joyeuse et simple.<br>Téléphone, tablette, TV Android et PC Windows.</p>
+  <p class="lead">Tes chaînes, films et séries avec ton abonnement IPTV, dans une appli joyeuse et simple.<br>Téléphone, tablette, TV Android, PC Windows et Mac.</p>
 
   <nav class="choices">
     <a class="choice" href="#telephone"><span class="orb o-violet">📱</span>Téléphone et tablette</a>
     <a class="choice" href="#tv"><span class="orb o-teal">📺</span>TV</a>
     <a class="choice" href="#pc"><span class="orb o-rose">💻</span>PC</a>
+    <a class="choice" href="#mac"><span class="orb o-violet">🍎</span>Mac</a>
   </nav>
 
   <div class="card mail">
@@ -157,6 +159,7 @@
       <li><b>Télé, box Android TV, Google TV</b> : Android TV 8 ou plus récent.</li>
       <li><b>Fire TV (Amazon)</b> : Fire OS 7 ou plus récent. Pour vérifier : <b>Paramètres › Ma Fire TV › À propos</b>.</li>
       <li><b>Ordinateur</b> : Windows 10 ou 11.</li>
+      <li><b>Mac</b> : macOS 11 (Big Sur) ou plus récent, puce Apple (M1, M2, M3, M4) ou processeur Intel. Pour vérifier : <b>menu Pomme (en haut à gauche) › À propos de ce Mac</b>.</li>
       <li><b>iPhone, iPad, Apple TV, TV Samsung (Tizen), LG (webOS)</b> : pas d'appli pour le moment. Sur une TV Samsung ou LG, tu peux regarder Naïolle depuis ton téléphone Android avec la <b>recopie d'écran</b>, si ta TV la propose.</li>
     </ol>
     <p>Tu peux tout essayer gratuitement : <b>7 jours d'essai Premium</b> à l'inscription, et le Premium ne s'achète que depuis l'appli.</p>
@@ -212,9 +215,39 @@
     <span class="small" id="pcinfo">Le logiciel PC arrive très bientôt.</span>
   </section>
 
+  <section class="card" id="mac">
+    <h2><span class="orb big o-violet">🍎</span><span class="t">Sur mon Mac (sans l'App Store)</span></h2>
+    <p><b>Quel Mac as-tu ?</b> Menu <b>Pomme</b> (en haut à gauche de l'écran) › <b>À propos de ce Mac</b>. Si tu lis <b>« Puce Apple »</b> (M1, M2, M3, M4), prends le <b>premier bouton</b>. Si tu lis <b>« Intel »</b>, prends le <b>second</b>.</p>
+    <ol>
+      <li>Appuie sur le bon bouton en bas de cette case, puis ouvre le fichier téléchargé <b>Naiolle-Player-Mac….dmg</b> (dans <b>Téléchargements</b>).</li>
+      <li>Une fenêtre s'ouvre : <b>glisse l'icône Naiolle Player sur le dossier Applications</b>. Attends la fin de la copie.</li>
+      <li>Ouvre le dossier <b>Applications</b> et double-clique sur <b>Naiolle Player</b>.</li>
+      <li>Connecte-toi avec la <b>même adresse e‑mail</b> que sur ton téléphone : ton Premium et ta playlist te suivent. Le code est <b class="hl">souvent dans les spams</b>.</li>
+    </ol>
+    <div class="card warn" style="margin:14px 0 0">
+      <h2><span class="orb o-rose">🛡️</span><span class="t">Le Mac affiche « non ouvert » : c'est normal</span></h2>
+      <p>Naïolle s'installe sans l'App Store, alors le Mac affiche <b>« Élément Naiolle Player non ouvert »</b> et <b>« Apple n'a pas pu confirmer… »</b>. Naïolle n'est pas dangereux. Il faut l'autoriser <b>une seule fois</b> :</p>
+      <ol>
+        <li>Clique sur <b>« Terminé »</b>. <span class="no">Ne clique pas sur « Placer dans la corbeille »</span>.</li>
+        <li>Ouvre <b>menu Pomme › Réglages Système › Confidentialité et sécurité</b>.</li>
+        <li>Descends tout en bas, jusqu'à <b>« Naiolle Player a été bloqué… »</b>, et clique sur <span class="yes">« Ouvrir quand même »</span>.</li>
+        <li>Tape le <b>mot de passe de ton Mac</b> (ou utilise Touch ID).</li>
+        <li>Double-clique à nouveau sur Naiolle Player, puis clique sur <span class="yes">« Ouvrir quand même »</span>. C'est fini : le Mac ne redemandera plus rien.</li>
+      </ol>
+      <p>💡 <b>Mac plus ancien (avant macOS 15 Sequoia)</b> : il suffit souvent de faire <b>clic droit</b> (ou Ctrl + clic) sur Naiolle Player › <b>Ouvrir</b>, puis encore <b>Ouvrir</b>.</p>
+      <p>🧰 <b>Toujours bloqué ?</b> Ouvre l'appli <b>Terminal</b> (Applications › Utilitaires), colle cette ligne, puis appuie sur Entrée :<br>
+        <span class="code" style="user-select:all">xattr -dr com.apple.quarantine "/Applications/Naiolle Player.app"</span><br>
+        Ensuite, ouvre Naiolle Player normalement.</p>
+    </div>
+    <div style="text-align:center;margin-top:14px"><span class="tag" id="vermac">Version 1.0.348</span></div>
+    <a class="btn" id="dlmac1" href="https://github.com/naiolle-player/naiolle-player.github.io/releases/download/mac-v1.0.348/Naiolle-Player-Mac-apple-silicon.dmg">🍎 Télécharger pour Mac à puce Apple</a>
+    <a class="btn" id="dlmac2" href="https://github.com/naiolle-player/naiolle-player.github.io/releases/download/mac-v1.0.348/Naiolle-Player-Mac-intel.dmg">🍎 Télécharger pour Mac Intel</a>
+    <span class="small">Fichier d'environ 180 Mo. Sur Mac, pas de mise à jour automatique : reviens sur cette page pour prendre la nouvelle version, puis remplace l'ancienne dans Applications.</span>
+  </section>
+
   <div class="card">
     <h2><span class="orb o-teal">🔄</span><span class="t">Les mises à jour</span></h2>
-    <p style="margin:0">Pas besoin de revenir ici : Naïolle se met à jour tout seul, depuis l'appli (une bannière s'affiche en haut de l'accueil). Si Android affiche de nouveau l'avertissement : <b>« Plus de détails »</b> puis <b>« Installer quand même »</b>.</p>
+    <p style="margin:0">Pas besoin de revenir ici : Naïolle se met à jour tout seul, depuis l'appli (une bannière s'affiche en haut de l'accueil). Si Android affiche de nouveau l'avertissement : <b>« Plus de détails »</b> puis <b>« Installer quand même »</b>. <b>Sur Mac</b> : télécharge la nouvelle version sur cette page.</p>
   </div>
 
   <div class="card">
@@ -240,6 +273,16 @@
       document.getElementById('pcinfo').textContent = 'Version ' + (pc.versionName || '');
     }
   }).catch(() => {});
+  // Mac : la dernière version publiée pour tout le monde (les boutons gardent la version connue si GitHub ne répond pas)
+  fetch('https://api.github.com/repos/naiolle-player/naiolle-player.github.io/releases?per_page=30', { cache: 'no-store' })
+    .then(r => r.json()).then(list => {
+      const rel = (list || []).find(x => x && !x.prerelease && !x.draft && /^mac-v/.test(x.tag_name || ''));
+      if (!rel) return;
+      const base = 'https://github.com/naiolle-player/naiolle-player.github.io/releases/download/' + rel.tag_name + '/';
+      document.getElementById('dlmac1').href = base + 'Naiolle-Player-Mac-apple-silicon.dmg';
+      document.getElementById('dlmac2').href = base + 'Naiolle-Player-Mac-intel.dmg';
+      document.getElementById('vermac').textContent = 'Version ' + rel.tag_name.replace('mac-v', '');
+    }).catch(() => {});
 </script>
 </body>
 </html>
