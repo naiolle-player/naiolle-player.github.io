@@ -30,6 +30,10 @@ Uniquement : ton adresse e-mail, tes données chiffrées (voir 3), la liste de t
 
 Pour améliorer l'appli et t'aider en cas de problème, Naïolle garde : le temps passé dans l'appli chaque jour, le nombre d'ouvertures, le type d'appareil (téléphone, tablette, TV ou PC), les heures de connexion, et le nombre de profils (dont profils enfants) avec le temps passé en mode enfant, sans aucun prénom ni âge. Jamais ce que tu regardes ou écoutes, jamais tes playlists. Seul l'administrateur de Naïolle les voit. Elles sont effacées au bout de 13 mois, ou tout de suite si tu supprimes ton compte.
 
+## 5 ter. Identifiant d'appareil
+
+Chaque appareil envoie au serveur un identifiant calculé à partir de l'appareil : mélangé, impossible à retourner et propre à Naïolle. Il sert à la limite d'appareils, à l'essai gratuit (un seul par appareil) et à bloquer un compte suspendu, même déconnecté. Naïolle compte aussi les vidéos lancées, ratées ou coupées, par heure et par type d'appareil, sans compte, sans identifiant et sans titre.
+
 ## 6. Services extérieurs
 
 Hébergement du compte : Supabase. Paiement du Premium : prestataire de paiement sécurisé (Naïolle ne voit jamais ta carte bancaire). Selon les fonctions que tu utilises : la recherche vocale et le scanner de QR code d'Android (Google), le Cast vers la TV (Google Cast), le DNS que tu choisis (Cloudflare, Google, Quad9), les pochettes d'albums (Deezer, MusicBrainz, via le relais de Naïolle), et les sites que tu ouvres dans le Navigateur Naïolle. Ils ne reçoivent de Naïolle que ce qui est nécessaire à la fonction utilisée.
